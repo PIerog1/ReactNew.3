@@ -1,0 +1,3 @@
+1zmiana class na className
+2.nie można deklarować const wewnątrz jsx
+3.profile jest obiektem trzeba  {profile.cty}

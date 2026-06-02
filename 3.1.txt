@@ -1,0 +1,4 @@
+1.JSX  expression to jest to co dajemy do klamerek
+a) Zmienne , liczby, wywoływanie funkcji, wyrażenia logiczne
+b) instrukcji , petli
+2. bo class jest zarezerwowane dla JavaScript
